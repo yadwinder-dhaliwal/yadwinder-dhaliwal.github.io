@@ -7,6 +7,15 @@
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <title>Yadwinder Dhaliwal · Portfolio</title>
 <meta name="description" content="Yadwinder Dhaliwal — Graphics and Real-Time Simulation Engineer. C++20, PhysX 5, OpenGL, Vulkan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yadwinder-dhaliwal.github.io/">
+<meta property="og:title" content="Yadwinder Dhaliwal · Graphics &amp; Real-Time Simulation Engineer">
+<meta property="og:description" content="C++20 projects in real-time physics and graphics: PhysX 5 vehicle physics, B-spline lunar terrain in OpenGL, and a Vulkan ray-traced LiDAR simulator.">
+<meta property="og:image" content="https://yadwinder-dhaliwal.github.io/media/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Yadwinder Dhaliwal">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -223,15 +232,15 @@ try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.docu
 
   <section id="projects">
     <h2>Selected projects</h2>
-    <p class="sub">C++ simulation and graphics work, newest first. Two are in active development.</p>
+    <p class="sub">C++ simulation and graphics work, newest first. One is in active development.</p>
     <div class="grid">
 
       <article class="card">
-        <div class="top"><h3>Project Selene <span class="badge">In progress</span></h3><span class="when mono">Oct 2026 – now · solo</span></div>
-        <figure class="media tall"><video src="media/selene.mp4" poster="media/selene.jpg" muted loop playsinline controls preload="none" aria-label="Project Selene current build"></video><figcaption>Current build · Tier 1</figcaption></figure>
+        <div class="top"><h3>Project Selene</h3><span class="when mono">Oct – Dec 2026 · solo</span></div>
+        <figure class="media"><video src="media/selene.mp4" poster="media/selene.jpg" muted loop playsinline controls preload="none" aria-label="Project Selene final demo on real Shackleton crater data"></video><figcaption>Final demo · real NASA data</figcaption></figure>
         <ul class="tags mono"><li>C++20</li><li>OpenGL</li><li>GLSL</li><li>Dear ImGui</li><li>Python/GDAL</li></ul>
-        <p><b>Lunar site modeler</b> for the south-pole terrain around Shackleton crater, built from NASA LOLA elevation data. I implemented B-spline curves and bicubic surfaces from scratch and fit them with a separable least-squares solver using a hand-written Cholesky decomposition, backed by unit tests against finite differences and exact bicubic reproduction.</p>
-        <p class="impact">On a 601×601 grid, RMS error drops from 159&nbsp;m to 7.7&nbsp;m (8×8 → 66×66 control points) with a 3.2&nbsp;ms fit; the 1.18M-triangle surface renders at 240&nbsp;FPS.</p>
+        <p><b>Lunar site modeler</b> for planning a base at Shackleton crater, at the Moon's south pole, on real NASA LOLA elevation data (30&nbsp;×&nbsp;30&nbsp;km, 751&nbsp;×&nbsp;751 samples). B-spline curves and bicubic surfaces are implemented from first principles (no spline or geometry libraries), fitted with a separable least-squares solver and a hand-written Cholesky decomposition, refined into a multiresolution hierarchy by knot insertion, and verified by unit tests against finite differences and exact bicubic reproduction. Roads are curves on the surface with a live grade check against NASA Lunar Terrain Vehicle limits and automatic cut-and-fill grading; landing pads, keep-out zones and structures are checked live against slope and safety rules, under shadow-mapped polar lighting.</p>
+        <p class="impact">0.52&nbsp;m RMS fit error on the real data; the demo site has 5.6&nbsp;km of graded road and zero rule violations. A spatial grid cut road grading from over 15&nbsp;s to under a second, and 19 unit tests pass on Windows (MSVC) and Linux (GCC).</p>
         <div class="actions"><a href="https://github.com/yadwinder-dhaliwal/Project-Selene-The-Lunar-Site-Modeler" target="_blank" rel="noopener">Repository →</a></div>
       </article>
 

@@ -19,7 +19,7 @@ media/
 ├── headshot.jpg    # 640×640 portrait
 ├── formula.mp4     # FormulaInfinite gameplay (1280 px, H.264, web-compressed)
 ├── formula.jpg     # poster frame
-├── selene.mp4      # Project Selene current build (Tier 1)
+├── selene.mp4      # Project Selene final demo (highlight clip)
 └── selene.jpg      # poster frame
 ```
 
@@ -58,4 +58,4 @@ ffmpeg -ss 5 -i media/name.mp4 -frames:v 1 -q:v 4 media/name.jpg
 - [x] Add the résumé PDF link (hero button)
 - [x] Fill in the JDC West IT Specialist description
 - [ ] Add RaySense and Anti Smurf media once there is something to show
-- [ ] Swap the Selene video as new tiers are finished
+- [x] Swap the Selene video for the final demo
